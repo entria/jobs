@@ -35,5 +35,12 @@
     "swizzle": "docusaurus swizzle",
     "write-heading-ids": "docusaurus write-heading-ids",
     "write-translations": "docusaurus write-translations"
+  },
+  "pnpm": {
+    "overrides": {
+      "proxy-addr@>=2.0.0 <2.0.8": "^2.0.8",
+      "shell-quote@>=1.0.0 <1.11.0": "^1.11.0",
+      "websocket-driver@>=0.7.0 <0.8.0": "^0.8.0"
+    }
   }
 }
